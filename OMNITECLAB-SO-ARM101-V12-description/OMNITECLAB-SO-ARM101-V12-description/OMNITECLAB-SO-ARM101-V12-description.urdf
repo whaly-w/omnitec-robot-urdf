@@ -1,0 +1,389 @@
+<?xml version="1.0"?>
+<robot name="OMNITECLAB-SO-ARM101-V12">
+
+  <material name="mat_191919"><color rgba="0.0980 0.0980 0.0980 1.0000"/></material>
+  <material name="mat_3c3c3c"><color rgba="0.2353 0.2353 0.2353 1.0000"/></material>
+  <material name="mat_4aa3df"><color rgba="0.2902 0.6392 0.8745 1.0000"/></material>
+  <material name="mat_c9c9c9"><color rgba="0.7882 0.7882 0.7882 1.0000"/></material>
+  <material name="mat_da5959"><color rgba="0.8549 0.3490 0.3490 1.0000"/></material>
+  <material name="mat_f2c200"><color rgba="0.9490 0.7608 0.0000 1.0000"/></material>
+  <material name="mat_f5f5f6"><color rgba="0.9608 0.9608 0.9647 1.0000"/></material>
+  <material name="mat_f6f6f3"><color rgba="0.9647 0.9647 0.9529 1.0000"/></material>
+
+  <link name="base_link">
+    <visual name="ST3215_Servo_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/ST3215_Servo_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="ST3215_Servo_1_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/ST3215_Servo_1_Body2.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <visual name="Base_motor_holder_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/Base_motor_holder_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="Base_motor_holder_SO101_1_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/Base_motor_holder_SO101_1_Body2.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="WaveShare_Mounting_Plate_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/WaveShare_Mounting_Plate_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="Base_SO101_Original_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link/Base_SO101_Original_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/base_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.0003820054 0.0311388839 0.041052617" rpy="0 0 0"/>
+      <mass value="0.1987353"/>
+      <inertia ixx="2.307959e-04" ixy="1.510596e-06" ixz="4.757618e-07" iyy="1.166335e-04" iyz="-1.351737e-05" izz="2.084892e-04"/>
+    </inertial>
+  </link>
+
+  <link name="shoulder_link">
+    <visual name="Rotation_Pitch_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/shoulder_link/Rotation_Pitch_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="Motor_holder_SO101_Base_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/shoulder_link/Motor_holder_SO101_Base_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="ST3215_Servo_2_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/shoulder_link/ST3215_Servo_2_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="ST3215_Servo_2_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/shoulder_link/ST3215_Servo_2_Body2.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/shoulder_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.00243152829 -0.0308474885 0.0292824379" rpy="0 0 0"/>
+      <mass value="0.1033727"/>
+      <inertia ixx="8.827209e-05" ixy="7.427138e-08" ixz="5.983695e-06" iyy="9.203831e-05" iyz="1.063045e-06" izz="2.219349e-05"/>
+    </inertial>
+  </link>
+
+  <link name="upper_arm_link">
+    <visual name="Upper_arm_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/upper_arm_link/Upper_arm_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="ST3215_Servo_3_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/upper_arm_link/ST3215_Servo_3_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="ST3215_Servo_3_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/upper_arm_link/ST3215_Servo_3_Body2.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/upper_arm_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0162227049 -0.0105209301 0.0917513374" rpy="0 0 0"/>
+      <mass value="0.1178790"/>
+      <inertia ixx="1.583529e-04" ixy="-4.285913e-06" ixz="5.561481e-06" iyy="1.619022e-04" iyz="2.598195e-05" izz="4.978431e-05"/>
+    </inertial>
+  </link>
+
+  <link name="lower_arm_link">
+    <visual name="Under_arm_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/lower_arm_link/Under_arm_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="ST3215_Servo_4_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/lower_arm_link/ST3215_Servo_4_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="ST3215_Servo_4_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/lower_arm_link/ST3215_Servo_4_Body2.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <visual name="Motor_holder_SO101_Wrist_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/lower_arm_link/Motor_holder_SO101_Wrist_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/lower_arm_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0160292009 -0.101203748 0.00333122754" rpy="0 0 0"/>
+      <mass value="0.1133204"/>
+      <inertia ixx="1.677549e-04" ixy="-7.094966e-06" ixz="4.229044e-07" iyy="2.982039e-05" iyz="8.598010e-06" izz="1.845316e-04"/>
+    </inertial>
+  </link>
+
+  <link name="wrist_link">
+    <visual name="Wrist_Roll_Pitch_SO101_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/wrist_link/Wrist_Roll_Pitch_SO101_1_Body1.stl"/></geometry>
+      <material name="mat_f6f6f3"/>
+    </visual>
+    <visual name="ST3215_Servo_5_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/wrist_link/ST3215_Servo_5_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="ST3215_Servo_5_Body2">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/wrist_link/ST3215_Servo_5_Body2.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/wrist_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0273392342 -0.0435415057 6.34063081e-05" rpy="0 0 0"/>
+      <mass value="0.0832052"/>
+      <inertia ixx="2.055222e-05" ixy="1.305300e-07" ixz="4.505093e-08" iyy="2.206281e-05" iyz="-5.123086e-08" izz="3.410314e-05"/>
+    </inertial>
+  </link>
+
+  <link name="Spicilist_Gripper">
+    <visual name="ZK_122_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/ZK_122_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="SG-ZIJI_15_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/SG-ZIJI_15_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="XG-ZIJI_16_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/XG-ZIJI_16_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="MOTOR-1723_3_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/MOTOR-1723_3_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="PCB-CHAZUO_92_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/PCB-CHAZUO_92_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="GE_27_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/GE_27_1_Body1.stl"/></geometry>
+      <material name="mat_191919"/>
+    </visual>
+    <visual name="Metal_Servo_Horn_Drive_v2_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Metal_Servo_Horn_Drive_v2_1_Body1.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <visual name="Metal_Servo_Horn_Driven_v2_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Metal_Servo_Horn_Driven_v2_1_Body1.stl"/></geometry>
+      <material name="mat_f5f5f6"/>
+    </visual>
+    <visual name="Base_Bottom_Actuated_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Base_Bottom_Actuated_1_Body1.stl"/></geometry>
+      <material name="mat_3c3c3c"/>
+    </visual>
+    <visual name="Base_Top_Actuated_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Base_Top_Actuated_1_Body1.stl"/></geometry>
+      <material name="mat_3c3c3c"/>
+    </visual>
+    <visual name="Actuator_Mount_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Actuator_Mount_1_Body1.stl"/></geometry>
+      <material name="mat_c9c9c9"/>
+    </visual>
+    <visual name="Actuator_Case_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Actuator_Case_1_Body1.stl"/></geometry>
+      <material name="mat_c9c9c9"/>
+    </visual>
+    <visual name="Specialist_Extension_Mount_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Specialist_Extension_Mount_1_Body1.stl"/></geometry>
+      <material name="mat_c9c9c9"/>
+    </visual>
+    <visual name="Actuated_Gripper_-_Camer_Mount_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper/Actuated_Gripper_-_Camer_Mount_1_Body1.stl"/></geometry>
+      <material name="mat_c9c9c9"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Spicilist_Gripper_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.000119346431 -0.055619516 0.0109459238" rpy="0 0 0"/>
+      <mass value="0.1448862"/>
+      <inertia ixx="1.173278e-04" ixy="-7.971684e-07" ixz="-1.816931e-06" iyy="8.372953e-05" iyz="-2.193824e-06" izz="9.305308e-05"/>
+    </inertial>
+  </link>
+
+  <link name="Left_Finger_Actuated">
+    <visual name="load_cell_80x12.7x12.7_placeholder_3_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Left_Finger_Actuated/load_cell_80x12.7x12.7_placeholder_3_Body1.stl"/></geometry>
+      <material name="mat_4aa3df"/>
+    </visual>
+    <visual name="Left_Finger_Actuated_1_Body9">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Left_Finger_Actuated/Left_Finger_Actuated_1_Body9.stl"/></geometry>
+      <material name="mat_3c3c3c"/>
+    </visual>
+    <visual name="Right_Tip_-_floating_on_load_cell_Mirror__1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Left_Finger_Actuated/Right_Tip_-_floating_on_load_cell_Mirror__1_Body1.stl"/></geometry>
+      <material name="mat_f2c200"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Left_Finger_Actuated_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.0237705476 -0.0359837529 -0.0178206754" rpy="0 0 0"/>
+      <mass value="0.0956997"/>
+      <inertia ixx="6.205312e-05" ixy="-4.230366e-07" ixz="5.902321e-07" iyy="1.301150e-05" iyz="-1.903393e-05" izz="5.614306e-05"/>
+    </inertial>
+  </link>
+
+  <link name="Right_Finger_Actuated">
+    <visual name="load_cell_80x12.7x12.7_placeholder_2_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Right_Finger_Actuated/load_cell_80x12.7x12.7_placeholder_2_Body1.stl"/></geometry>
+      <material name="mat_4aa3df"/>
+    </visual>
+    <visual name="Right_Finger_Actuated_1_Body3">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Right_Finger_Actuated/Right_Finger_Actuated_1_Body3.stl"/></geometry>
+      <material name="mat_3c3c3c"/>
+    </visual>
+    <visual name="Right_Tip_-_floating_on_load_cell_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Right_Finger_Actuated/Right_Tip_-_floating_on_load_cell_1_Body1.stl"/></geometry>
+      <material name="mat_f2c200"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/Right_Finger_Actuated_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="-0.0237466914 -0.0359362323 -0.0178236425" rpy="0 0 0"/>
+      <mass value="0.0958048"/>
+      <inertia ixx="6.221088e-05" ixy="3.366814e-07" ixz="-6.183400e-07" iyy="1.307144e-05" iyz="-1.908829e-05" izz="5.633221e-05"/>
+    </inertial>
+  </link>
+
+  <link name="camera_link">
+    <visual name="Camera_Link_1_Body1">
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/camera_link/Camera_Link_1_Body1.stl"/></geometry>
+      <material name="mat_da5959"/>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <geometry><mesh filename="meshes/camera_link_collision.stl"/></geometry>
+    </collision>
+    <inertial>
+      <origin xyz="5.15113126e-14 3.31225921e-11 -0.0026175129" rpy="0 0 0"/>
+      <mass value="0.0003069"/>
+      <inertia ixx="7.084032e-09" ixy="0.000000e+00" ixz="0.000000e+00" iyy="8.302279e-09" iyz="-3.391730e-18" izz="1.457402e-08"/>
+    </inertial>
+  </link>
+
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="base_link"/>
+    <child link="shoulder_link"/>
+    <origin xyz="-0.00025 -0.00553632805 0.0628115318" rpy="0 0 0"/>
+    <axis xyz="0 0 1"/>
+    <limit lower="-1.745329" upper="1.745329" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="shoulder_lift" type="revolute">
+    <parent link="shoulder_link"/>
+    <child link="upper_arm_link"/>
+    <origin xyz="-0.01865 -0.0306 0.05415" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit lower="-1.658063" upper="1.658063" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="elbow_flex" type="revolute">
+    <parent link="upper_arm_link"/>
+    <child link="lower_arm_link"/>
+    <origin xyz="-0.0004 -0.02795 0.112569978" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit lower="-1.570796" upper="1.570796" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="wrist_flex" type="revolute">
+    <parent link="lower_arm_link"/>
+    <child link="wrist_link"/>
+    <origin xyz="-0.00035 -0.134849815 0.0052" rpy="0 0 0"/>
+    <axis xyz="-1 0 0"/>
+    <limit lower="-1.658063" upper="1.658063" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="wrist_roll" type="revolute">
+    <parent link="wrist_link"/>
+    <child link="Spicilist_Gripper"/>
+    <origin xyz="0.0186 -0.06175 4.71844785e-16" rpy="0 0 0"/>
+    <axis xyz="0 -1 0"/>
+    <limit lower="-1.221730" upper="1.221730" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="right_finger" type="revolute">
+    <parent link="Spicilist_Gripper"/>
+    <child link="Right_Finger_Actuated"/>
+    <origin xyz="-0.0125 -0.0758555292 0.0244270562" rpy="0 0 0"/>
+    <axis xyz="0 0.342020143 -0.939692621"/>
+    <limit lower="-0.174533" upper="0.610865" effort="2.94" velocity="4.7"/>
+  </joint>
+
+  <joint name="left_finger" type="revolute">
+    <parent link="Spicilist_Gripper"/>
+    <child link="Left_Finger_Actuated"/>
+    <origin xyz="0.0125 -0.07586237 0.0244458512" rpy="0 0 0"/>
+    <axis xyz="0 0.342020143 -0.939692621"/>
+    <limit lower="-0.610865" upper="0.174533" effort="2.94" velocity="4.7"/>
+    <mimic joint="right_finger" multiplier="-1" offset="0"/>
+  </joint>
+
+  <joint name="camera_fixed_joint" type="fixed">
+    <parent link="Spicilist_Gripper"/>
+    <child link="camera_link"/>
+    <origin xyz="9.9312919e-16 -0.0681259503 0.107100191" rpy="-2.35619449 -0 3.14159265"/>
+  </joint>
+
+</robot>
